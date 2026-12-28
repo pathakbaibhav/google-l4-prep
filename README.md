@@ -4,6 +4,10 @@ A day-by-day plan from zero prep to a Google L4 (SWE III) loop, built for the la
 classic DSA + system design rounds, at least one **in-person** round (no AI), and a piloted
 **AI-assisted code comprehension** round on some teams.
 
+## Website
+
+`index.html` is an interactive version of the whole plan: today's tasks, a week picker, progress bars and clickable checkboxes (saved in your browser). `scripts/setup_github.sh` turns on GitHub Pages so it's served at `https://<you>.github.io/google-l4-prep/` (free plan: repo must be public).
+
 ## How to use this repo
 
 1. **Each week = one GitHub issue** with clickable checkboxes (created by `scripts/setup_github.sh`).

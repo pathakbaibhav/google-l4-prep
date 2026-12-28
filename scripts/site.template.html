@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google L4 prep</title>
+<meta name="claude:search" content="A 16-week interview preparation tracker for a Google L4 software engineer loop. Each day lists study links, LeetCode problems and video searches with checkboxes, and progress bars show how far each week and the whole plan have come. Clean white layout with a yellow highlight on the overall progress figure, like a study planner or habit tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#e9ecef);--soft:light-dark(#5b6470,#9aa3ad);--rule:light-dark(#e3e6ea,#252b33);--panel:light-dark(#f5f6f8,#171c22);--y:#ffd84a;--slate:light-dark(#3b4654,#8b98a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800}
+a{color:inherit;text-decoration-color:var(--slate);text-underline-offset:3px}
+a:hover{text-decoration-color:currentColor}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;min-height:56px}
+nav b{font-weight:800;margin-right:auto}
+nav a{text-decoration:none;color:var(--soft);font-weight:600;padding:8px 0}
+nav a:hover{color:var(--ink)}
+@media(max-width:480px){nav b{display:none}nav .wrap{gap:4px 16px}}
+</style>
+<nav><div class="wrap"><b>Google L4 prep</b><a href="#today">Today</a><a href="#plan">Plan</a><a href="#resources">Resources</a><a href="#notes">Notes</a></div></nav>
+
+<style>
+#top .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:820px){#top .wrap{grid-template-columns:minmax(0,1fr)}}
+.lead h1{font-size:clamp(32px,5vw,52px)}
+.lead p{color:var(--soft);max-width:60ch;margin:14px 0 0}
+.fig{background:var(--y);color:#101418;border-radius:14px;padding:22px 24px;margin-top:24px}
+.fig .big{font-size:clamp(44px,7vw,72px);font-weight:800;line-height:1}
+.fig .sub{font-weight:600;margin-top:6px}
+.fig .bar{height:10px;background:rgba(16,20,24,.15);border-radius:6px;margin-top:14px;overflow:hidden}
+.fig .bar i{display:block;height:100%;background:#101418;border-radius:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.stats div{border-top:2px solid var(--ink);padding-top:8px}
+.stats b{display:block;font-size:26px;font-weight:800}
+.stats span{color:var(--soft);font-size:14px}
+#today h2{font-size:28px}
+.daycard{border:1px solid var(--rule);border-radius:14px;padding:20px;background:var(--panel)}
+.daycard .meta{color:var(--soft);font-size:14px;margin:6px 0 12px}
+</style>
+<header class="band" id="top"><div class="wrap">
+  <div class="lead">
+    <h1>16 weeks to a Google L4 loop</h1>
+    <p>Classic DSA and system design for the in-person rounds, plus AI-era skills for the piloted AI-assisted round. Tick tasks as you finish them; progress saves in this browser.</p>
+    <div class="fig"><div class="big" id="pct">0%</div><div class="sub" id="pctsub">of all tasks done</div><div class="bar"><i id="pctbar" style="width:0%"></i></div></div>
+    <div class="stats"><div><b id="st-week">–</b><span>current week</span></div><div><b id="st-streak">0</b><span>days fully done</span></div><div><b id="st-left">–</b><span>days to taper week</span></div></div>
+  </div>
+  <section id="today" aria-label="Today"><div class="daycard" id="todaycard"></div></section>
+</div></header>
+
+<style>
+.tasks{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.tasks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start;padding:6px 0;border-bottom:1px solid var(--rule)}
+.tasks li:last-child{border-bottom:0}
+.tasks input{width:22px;height:22px;margin:2px 0 0;accent-color:#101418;cursor:pointer}
+:root[data-theme=dark] .tasks input{accent-color:var(--y)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tasks input{accent-color:var(--y)}}
+.tasks label{cursor:pointer}
+.tasks li.done label{color:var(--soft);text-decoration:line-through;text-decoration-color:var(--soft)}
+.tasks .vid{color:var(--soft);font-size:14px}
+</style>
+
+<style>
+#plan h2{font-size:clamp(28px,4vw,40px)}
+.weeks{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px;margin:20px 0 28px}
+.weeks button{text-align:left;padding:10px 12px;height:auto;display:grid;gap:4px;background:var(--bg)}
+.weeks button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.weeks .n{font-weight:800}
+.weeks .d{font-size:13px;color:var(--soft)}
+.weeks .b{height:6px;background:var(--rule);border-radius:4px;overflow:hidden}
+.weeks .b i{display:block;height:100%;background:var(--ink)}
+.weeks .now .n::after{content:" · now";color:var(--soft);font-weight:600}
+.whead{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;margin-bottom:16px}
+.whead h3{font-size:clamp(22px,3vw,30px)}
+.whead p{margin:0;color:var(--soft)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.day{border:1px solid var(--rule);border-radius:12px;padding:16px}
+.day.is-today{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.day h4{margin:0 0 8px;font-size:17px;display:flex;justify-content:space-between;gap:8px}
+.day h4 span{color:var(--soft);font-weight:600;font-size:14px}
+.wtools{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+<section class="band" id="plan" style="border-top:1px solid var(--rule)"><div class="wrap">
+  <h2>The plan, day by day</h2>
+  <div class="weeks" id="weeks" role="group" aria-label="Weeks"></div>
+  <div class="whead"><div><h3 id="wtitle"></h3><p id="wmeta"></p></div><div class="wtools"><button id="prev" type="button">Previous week</button><button id="next" type="button">Next week</button></div></div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<style>
+#resources{background:var(--panel);border-top:1px solid var(--rule)}
+#resources h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+#resources>.wrap>p{color:var(--soft);margin:0 0 20px}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px 28px}
+.res h3{font-size:17px;margin-bottom:6px}
+.res ul{margin:0;padding-left:18px}
+.res li{margin:3px 0}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:32px}
+.rules div{background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:14px 16px}
+.rules b{display:block;margin-bottom:4px}
+</style>
+<section class="band" id="resources"><div class="wrap">
+  <h2>Resources</h2>
+  <p>Reading and videos for every topic in the plan. Problem links live in each day above.</p>
+  <div class="res" id="res"></div>
+  <div class="rules">
+    <div><b>Struggle first</b>20–25 minutes before any hint. Then ask an AI for one nudge, no code.</div>
+    <div><b>AI as reviewer</b>Paste your finished solution and ask for a Google-interviewer critique.</div>
+    <div><b>Fridays: no AI</b>Re-solve old problems from a blank page. That is what the in-person round checks.</div>
+    <div><b>Never covertly</b>In an approved AI round, use it openly and narrate how you verify its output.</div>
+  </div>
+</div></section>
+
+<style>
+#notes h2{font-size:clamp(28px,4vw,40px);margin-bottom:16px}
+.notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:820px){.notes{grid-template-columns:minmax(0,1fr)}}
+.notes h3{font-size:18px;margin-bottom:8px}
+.notes p{color:var(--soft);margin:0 0 10px}
+textarea{width:100%;min-height:260px;font:16px/1.5 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px}
+pre{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px;font-size:14px;line-height:1.5;margin:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+#msg{color:var(--soft);font-size:14px;min-height:1.4em}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+</style>
+<section class="band" id="notes" style="border-top:1px solid var(--rule)"><div class="wrap">
+  <h2>Notes and backup</h2>
+  <div class="notes">
+    <div>
+      <h3>Mistakes log</h3>
+      <p>One line per miss: problem, why (pattern, bug, edge case, too slow), what you'll do differently. Re-read every Friday.</p>
+      <textarea id="mistakes" placeholder="e.g. 7 Jan · Longest Repeating Character Replacement · didn't see the window-validity trick · write the invariant first"></textarea>
+      <h3 style="margin-top:20px">Move progress to another device</h3>
+      <p>Progress is stored in this browser only. Copy the code here and paste it on the other device.</p>
+      <div class="row"><button id="copy" type="button">Copy progress code</button><button id="restore" type="button">Restore from code</button></div>
+      <textarea id="code" style="min-height:80px" placeholder="Paste a progress code here, then press Restore"></textarea>
+      <div id="msg" role="status"></div>
+    </div>
+    <div>
+      <h3>C++ cheat sheet</h3>
+      <p>Write it out by hand once in Week 0.</p>
+      <div class="row"><button id="copycpp" type="button">Copy</button></div>
+      <pre id="cpp"></pre>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">Built from <code>scripts/generate.py</code>. Dates are in India time. Calendar file: <code>calendar/google-l4-prep.ics</code> in the repo.</div></footer>
+
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const KEY = 'l4prep.v1', NKEY = 'l4prep.notes';
+const $ = id => document.getElementById(id);
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { S = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const local = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const TODAY = local(new Date());
+const fmt = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' }); };
+const mapHref = h => {
+  if (/^https?:/.test(h)) return h;
+  if (/cpp-cheatsheet/.test(h)) return '#notes';
+  if (/mistakes-log/.test(h)) return '#notes';
+  if (/resources\//.test(h)) return '#resources';
+  return D.repo ? D.repo + '/blob/main/' + h.replace(/^(\.\.\/)+/, '') : '#resources';
+};
+const md = t => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, a, h) => {
+  const u = mapHref(h.replace(/&amp;/g, '&'));
+  const ext = /^https?:/.test(u);
+  return '<a href="' + esc(u) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + a + '</a>';
+}).replace(/ · (<a [^>]*>videos?<\/a>)/g, ' <span class="vid">· $1</span>');
+
+const all = [];
+D.weeks.forEach(w => w.days.forEach(d => d.tasks.forEach((t, i) => all.push(w.n + '-' + d.day + '-' + i))));
+const dayIds = d => d.tasks.map((t, i) => d.w + '-' + d.day + '-' + i);
+D.weeks.forEach(w => w.days.forEach(d => d.w = w.n));
+const flat = D.weeks.flatMap(w => w.days);
+
+const taskList = d => '<ul class="tasks">' + d.tasks.map((t, i) => {
+  const id = d.w + '-' + d.day + '-' + i, on = !!S[id];
+  return '<li class="' + (on ? 'done' : '') + '"><input type="checkbox" id="t' + id + '" data-id="' + id + '"' + (on ? ' checked' : '') + '><label for="t' + id + '">' + md(t) + '</label></li>';
+}).join('') + '</ul>';
+
+const curWeek = () => { const w = D.weeks.find(w => TODAY >= w.start && TODAY <= w.end); return w ? w.n : (TODAY < D.weeks[0].start ? 0 : D.weeks[D.weeks.length - 1].n); };
+let sel = curWeek();
+
+function renderTop() {
+  const done = all.filter(id => S[id]).length, p = all.length ? Math.round(done / all.length * 100) : 0;
+  $('pct').textContent = p + '%';
+  $('pctsub').textContent = done + ' of ' + all.length + ' tasks done';
+  $('pctbar').style.width = p + '%';
+  $('st-week').textContent = 'Week ' + curWeek();
+  $('st-streak').textContent = flat.filter(d => d.tasks.length && dayIds(d).every(id => S[id])).length;
+  const taper = D.weeks[D.weeks.length - 1].start, [y, m, dd] = taper.split('-').map(Number);
+  const left = Math.max(0, Math.round((new Date(y, m - 1, dd) - new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())) / 864e5));
+  $('st-left').textContent = left;
+}
+function renderToday() {
+  let d = flat.find(x => x.date === TODAY), label = 'Today';
+  if (!d) { d = flat.find(x => x.date > TODAY) || flat[flat.length - 1]; label = d.date > TODAY ? 'Next up' : 'Last day'; }
+  const w = D.weeks.find(x => x.n === d.w);
+  $('todaycard').innerHTML = '<h2>' + label + ' · ' + esc(fmt(d.date)) + '</h2><div class="meta">Week ' + w.n + ' · ' + esc(w.theme) + ' · ' + esc(d.time) + '</div>' + taskList(d);
+}
+function renderWeeks() {
+  const now = curWeek();
+  $('weeks').innerHTML = D.weeks.map(w => {
+    const ids = w.days.flatMap(dayIds), p = ids.length ? Math.round(ids.filter(id => S[id]).length / ids.length * 100) : 0;
+    return '<button type="button" data-w="' + w.n + '" aria-pressed="' + (w.n === sel) + '" class="' + (w.n === now ? 'now' : '') + '"><span class="n">Week ' + w.n + '</span><span class="d">' + esc(fmt(w.start)) + '</span><span class="b"><i style="width:' + p + '%"></i></span></button>';
+  }).join('');
+}
+function renderWeek() {
+  const w = D.weeks.find(x => x.n === sel);
+  const ids = w.days.flatMap(dayIds), done = ids.filter(id => S[id]).length;
+  $('wtitle').textContent = 'Week ' + w.n + ': ' + w.theme;
+  $('wmeta').textContent = w.phase + ' · ' + fmt(w.start) + ' to ' + fmt(w.end) + ' · ' + done + ' of ' + ids.length + ' done';
+  $('days').innerHTML = w.days.map(d => '<div class="day' + (d.date === TODAY ? ' is-today' : '') + '"><h4>' + esc(fmt(d.date)) + '<span>' + esc(d.time) + '</span></h4>' + taskList(d) + '</div>').join('');
+  $('prev').disabled = sel === D.weeks[0].n; $('next').disabled = sel === D.weeks[D.weeks.length - 1].n;
+}
+function renderAll() { renderTop(); renderToday(); renderWeeks(); renderWeek(); }
+
+$('res').innerHTML = D.resources.map(r => '<div><h3>' + esc(r.title) + '</h3><ul>' + r.links.map(l => '<li><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a></li>').join('') + '</ul></div>').join('');
+$('cpp').textContent = D.cpp;
+
+document.addEventListener('change', e => {
+  const id = e.target.dataset && e.target.dataset.id; if (!id) return;
+  if (e.target.checked) S[id] = 1; else delete S[id];
+  save(); renderAll();
+  const el = document.getElementById('t' + id); if (el) el.focus();
+});
+$('weeks').addEventListener('click', e => { const b = e.target.closest('button[data-w]'); if (!b) return; sel = +b.dataset.w; location.hash = 'week-' + sel; renderWeeks(); renderWeek(); });
+$('prev').addEventListener('click', () => { sel--; location.hash = 'week-' + sel; renderWeeks(); renderWeek(); });
+$('next').addEventListener('click', () => { sel++; location.hash = 'week-' + sel; renderWeeks(); renderWeek(); });
+const fromHash = () => { const m = location.hash.match(/^#week-(\d+)$/); if (m && D.weeks.some(w => w.n === +m[1])) { sel = +m[1]; renderWeeks(); renderWeek(); document.getElementById('plan').scrollIntoView(); } };
+addEventListener('hashchange', fromHash);
+
+const notes = $('mistakes');
+try { notes.value = localStorage.getItem(NKEY) || ''; } catch (e) {}
+notes.addEventListener('input', () => { try { localStorage.setItem(NKEY, notes.value); } catch (e) {} });
+
+const say = t => { $('msg').textContent = t; };
+$('copy').addEventListener('click', async () => {
+  const code = btoa(JSON.stringify(Object.keys(S)));
+  $('code').value = code;
+  try { await navigator.clipboard.writeText(code); say('Copied. Paste it on the other device and press Restore.'); } catch (e) { say('Code is in the box below: select it and copy.'); }
+});
+$('restore').addEventListener('click', () => {
+  try { const ids = JSON.parse(atob($('code').value.trim())); S = {}; ids.forEach(id => { if (all.includes(id)) S[id] = 1; }); save(); renderAll(); say('Restored ' + Object.keys(S).length + ' completed tasks.'); }
+  catch (e) { say('That code could not be read. Copy it again from the other device.'); }
+});
+$('copycpp').addEventListener('click', async () => { try { await navigator.clipboard.writeText(D.cpp); $('copycpp').textContent = 'Copied'; } catch (e) { $('copycpp').textContent = 'Select and copy'; } });
+
+renderAll();
+fromHash();
+}
+</script>
+</body>
+</html>

@@ -375,6 +375,52 @@ def ics(weeks, start, repo_url):
     L.append("END:VCALENDAR")
     return "\r\n".join(L) + "\r\n"
 
+def write_site(out, weeks, start, repo):
+    import json, re
+    tpl = f"{out}/scripts/site.template.html"
+    if not os.path.exists(tpl):
+        return
+    W_ = []
+    for n, (theme, days) in weeks.items():
+        ds = []
+        for day, tasks in days:
+            hhmm, mins = TIMES.get(day, TIMES["weekday"])
+            h, m = map(int, hhmm.split(":"))
+            e = dt.datetime(2000, 1, 1, h, m) + dt.timedelta(minutes=mins)
+            ds.append({"day": day, "date": date_for(start, n, day).isoformat(),
+                       "time": f"{hhmm}–{e:%H:%M}", "tasks": tasks})
+        W_.append({"n": n, "theme": theme, "phase": PHASE[n], "start": week_start(start, n).isoformat(),
+                   "end": date_for(start, n, "Sun").isoformat(), "days": ds})
+    R = []
+    for key, (nm, links, q) in TOPICS.items():
+        R.append({"title": nm, "links": [list(l) for l in links] + [["Videos", yt(q)]]})
+    R.append({"title": "System design (L4 / NALSD)", "links": [
+        ["Hello Interview: System Design in a Hurry", HI + "in-a-hurry/introduction"],
+        ["Google SRE: Non-abstract large system design", "https://sre.google/workbook/non-abstract-design/"],
+        ["System Design Primer", "https://github.com/donnemartin/system-design-primer"],
+        ["Latency numbers every programmer should know", "https://gist.github.com/jboner/2841832"],
+        ["ByteByteGo videos", "https://www.youtube.com/@ByteByteGo"]]})
+    R.append({"title": "Googleyness & Leadership", "links": [
+        ["Tech Interview Handbook: Behavioral", "https://www.techinterviewhandbook.org/behavioral-interview/"],
+        ["Google: How we hire", "https://www.google.com/about/careers/applications/how-we-hire/"],
+        ["Videos", yt("google googleyness leadership interview")]]})
+    R.append({"title": "AI-era code comprehension drills", "links": [[nm, url] for _, (nm, url, g) in sorted(TRACKB.items())]})
+    R.append({"title": "Practice & channels", "links": [
+        ["NeetCode roadmap", "https://neetcode.io/roadmap"], ["NeetCode (YouTube)", "https://www.youtube.com/@NeetCode"],
+        ["take U forward (YouTube)", "https://www.youtube.com/@takeUforward"], ["interviewing.io mocks", "https://interviewing.io"]]})
+    seen, R2 = set(), []
+    for r in R:
+        if r["title"] not in seen:
+            seen.add(r["title"]); R2.append(r)
+    cpp = ""
+    cf = f"{out}/resources/cpp-cheatsheet.md"
+    if os.path.exists(cf):
+        m = re.search(r"```cpp\n(.*?)```", open(cf, encoding="utf-8").read(), re.S)
+        cpp = m.group(1) if m else ""
+    data = json.dumps({"repo": repo, "weeks": W_, "resources": R2, "cpp": cpp}, ensure_ascii=False).replace("</", "<\\/")
+    with open(tpl, encoding="utf-8") as f:
+        write(f"{out}/index.html", f.read().replace("{{DATA}}", data))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--start", default="2026-12-29", help="first day of Week 0 (YYYY-MM-DD)")
@@ -426,6 +472,7 @@ def main():
           "3. API + data model (5 min)", "4. High-level diagram (10 min)", "5. Deep dive on 1–2 components (15 min)",
           "6. Failure modes, monitoring, trade-offs (5 min)", ""]
     write(f"{out}/resources/system-design.md", "\n".join(S))
+    write_site(out, weeks, start, a.repo_url.rstrip("/"))
     tpl = f"{out}/scripts/README.template.md"
     if os.path.exists(tpl):
         with open(tpl, encoding="utf-8") as f:
