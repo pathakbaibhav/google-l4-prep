@@ -1,0 +1,2172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//google-l4-prep//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Google L4 prep
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:75182d12-9310-522b-8f86-c646eb3114dd@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20261229T210000
+DTEND;TZID=Asia/Kolkata:20261229T223000
+SUMMARY:L4 prep · W0 Tue: Setup
+DESCRIPTION:☐ Email/ask your recruiter: classic vs AI-assisted format? w
+ hich rounds in person? design or 4th coding round?\n☐ Read the roadmap d
+ oc end to end\; set up this repo and import the calendar\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-00.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -00.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bea8274-cff4-512c-9ebe-04f81f732169@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20261230T210000
+DTEND;TZID=Asia/Kolkata:20261230T223000
+SUMMARY:L4 prep · W0 Wed: Setup
+DESCRIPTION:☐ C++ refresh: write the STL cheat sheet by hand (resources/
+ cpp-cheatsheet.md)\n☐ Set up a plain editor / Google Doc for no-autocomp
+ lete practice\n\nChecklist: https://github.com/pathakbaibhav/google-l4-pre
+ p/blob/main/roadmap/week-00.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -00.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f02390f7-4cf7-5921-a50f-c58b3f67c15e@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20261231T210000
+DTEND;TZID=Asia/Kolkata:20261231T223000
+SUMMARY:L4 prep · W0 Thu: Setup
+DESCRIPTION:☐ Baseline test (timed\, no AI): Solve Two Sum\n☐ Solve Va
+ lid Parentheses\n☐ Solve Merge Two Sorted Lists\n☐ Solve Group Anagram
+ s\n☐ Solve Number of Islands\n☐ Write down where you got stuck → sta
+ rt mistakes-log.md\n\nChecklist: https://github.com/pathakbaibhav/google-l
+ 4-prep/blob/main/roadmap/week-00.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -00.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f11d7fd7-5271-5a1f-8f87-c8be0cb08351@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270101T210000
+DTEND;TZID=Asia/Kolkata:20270101T223000
+SUMMARY:L4 prep · W0 Fri: Setup
+DESCRIPTION:☐ Refresh resume\; pick the 2–3 projects you'll defend in 
+ G&L\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/mai
+ n/roadmap/week-00.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -00.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a21b73e-e591-56d5-928c-57646df92c03@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270102T100000
+DTEND;TZID=Asia/Kolkata:20270102T140000
+SUMMARY:L4 prep · W0 Sat: Setup
+DESCRIPTION:☐ Skim resources/dsa.md and bookmark the NeetCode roadmap\n\
+ nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/road
+ map/week-00.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -00.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b84384fb-6fde-554a-921b-b77ee9aa2986@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270103T100000
+DTEND;TZID=Asia/Kolkata:20270103T130000
+SUMMARY:L4 prep · W0 Sun: Setup
+DESCRIPTION:☐ Rest / buffer\n\nChecklist: https://github.com/pathakbaibh
+ av/google-l4-prep/blob/main/roadmap/week-00.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -00.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b189d8dd-e780-523e-80cf-d216ff4ddaff@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270104T210000
+DTEND;TZID=Asia/Kolkata:20270104T223000
+SUMMARY:L4 prep · W1 Mon: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Study: Arrays & hashing — Tech Interview Handbook: Array
+ \, Tech Interview Handbook: Hash table\, NeetCode roadmap\n☐ Solve Two S
+ um\n☐ Solve Contains Duplicate\n☐ Solve Valid Anagram\n☐ Solve Group
+  Anagrams\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/bl
+ ob/main/roadmap/week-01.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f30e6962-032a-5694-b881-acfede3eaf1f@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270105T210000
+DTEND;TZID=Asia/Kolkata:20270105T223000
+SUMMARY:L4 prep · W1 Tue: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Solve Top K Frequent Elements\n☐ Solve Product of Array 
+ Except Self\n☐ Solve Valid Sudoku\n☐ Solve Longest Consecutive Sequenc
+ e\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/
+ roadmap/week-01.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f178572-bb10-550a-963c-72a622e74162@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270106T210000
+DTEND;TZID=Asia/Kolkata:20270106T223000
+SUMMARY:L4 prep · W1 Wed: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Solve Valid Palindrome\n☐ Solve Two Sum II Input Array I
+ s Sorted\n☐ Solve 3Sum\n☐ Solve Container with Most Water\n\nChecklist
+ : https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-0
+ 1.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eda11e4-0975-538d-aba0-fee4c22d4498@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270107T210000
+DTEND;TZID=Asia/Kolkata:20270107T223000
+SUMMARY:L4 prep · W1 Thu: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Solve Best Time to Buy and Sell Stock\n☐ Solve Longest S
+ ubstring Without Repeating Characters\n☐ Solve Longest Repeating Charact
+ er Replacement\n☐ Solve Permutation in String\n☐ Do one problem today 
+ in a plain editor with no compiler\, narrating out loud\n\nChecklist: http
+ s://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-01.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b924250-e61a-5f8f-abdd-841ec9a12597@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270108T210000
+DTEND;TZID=Asia/Kolkata:20270108T223000
+SUMMARY:L4 prep · W1 Fri: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n\nChecklist: ht
+ tps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-01.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:569b6a48-05d6-5c57-b5b3-f7a61c6f9655@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270109T100000
+DTEND;TZID=Asia/Kolkata:20270109T140000
+SUMMARY:L4 prep · W1 Sat: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Study: Two pointers & sliding window — Tech Interview Ha
+ ndbook: String\n☐ Solve Majority Element\n☐ Solve Move Zeroes\n☐ Sol
+ ve Subarray Sum Equals K\n☐ Solve Minimum Window Substring\n\nChecklist:
+  https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-01
+ .md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a926400-d3b8-5297-a71a-9bb10b2407c0@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270110T100000
+DTEND;TZID=Asia/Kolkata:20270110T130000
+SUMMARY:L4 prep · W1 Sun: Arrays\, strings\, hashing\, two pointers\, sli
+ ding window
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-01.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -01.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0aa86d5a-bf2a-5c63-8cda-d01d317eb108@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270111T210000
+DTEND;TZID=Asia/Kolkata:20270111T223000
+SUMMARY:L4 prep · W2 Mon: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Study: Stacks\, queues\, monotonic stack — TIH: Stack\, 
+ TIH: Queue\n☐ Solve Valid Parentheses\n☐ Solve Min Stack\n☐ Solve Ev
+ aluate Reverse Polish Notation\n☐ Solve Implement Queue Using Stacks\n\n
+ Checklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadm
+ ap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:954fe442-3c6e-50eb-8e38-04c5a305805a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270112T210000
+DTEND;TZID=Asia/Kolkata:20270112T223000
+SUMMARY:L4 prep · W2 Tue: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Solve Generate Parentheses\n☐ Solve Daily Temperatures\n
+ ☐ Solve Next Greater Element I\n☐ Solve Car Fleet\n\nChecklist: https:
+ //github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f7696860-fab2-569b-8997-dcd08672d7ea@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270113T210000
+DTEND;TZID=Asia/Kolkata:20270113T223000
+SUMMARY:L4 prep · W2 Wed: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Solve Binary Search\n☐ Solve Search a 2D Matrix\n☐ Sol
+ ve Koko Eating Bananas\n☐ Solve Find Minimum in Rotated Sorted Array\n\n
+ Checklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadm
+ ap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed6a8c69-6228-5c4d-8cbd-e8b9b104a806@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270114T210000
+DTEND;TZID=Asia/Kolkata:20270114T223000
+SUMMARY:L4 prep · W2 Thu: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Solve Search in Rotated Sorted Array\n☐ Solve Time Based
+  Key Value Store\n☐ Solve Capacity to Ship Packages within D Days\n☐ D
+ o one problem today in a plain editor with no compiler\, narrating out lou
+ d\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/
+ roadmap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2ac3527-b779-5518-98e4-344fbb89ce11@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270115T210000
+DTEND;TZID=Asia/Kolkata:20270115T223000
+SUMMARY:L4 prep · W2 Fri: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Two Sum\, Contains Duplicate\n☐ Spaced revie
+ w: re-solve 4 random problems from earlier weeks\, no AI\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1c6fbb-df78-518e-8743-5c3e767c4fc5@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270116T100000
+DTEND;TZID=Asia/Kolkata:20270116T140000
+SUMMARY:L4 prep · W2 Sat: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Study: Binary search (incl. on the answer) — TIH: Sortin
+ g & searching\, cp-algorithms: Binary search\n☐ Solve Largest Rectangle 
+ in Histogram\n☐ Solve Split Array Largest Sum\n☐ Solve Median of Two S
+ orted Arrays\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep
+ /blob/main/roadmap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44273eca-798d-57dc-a0df-ef84e1188f34@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270117T100000
+DTEND;TZID=Asia/Kolkata:20270117T130000
+SUMMARY:L4 prep · W2 Sun: Stacks\, queues\, monotonic stack\, binary sear
+ ch
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-02.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -02.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5921a8a9-57e3-573f-ac6f-d9e64ff2b2d0@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270118T210000
+DTEND;TZID=Asia/Kolkata:20270118T223000
+SUMMARY:L4 prep · W3 Mon: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Study: Linked lists — TIH: Linked list\n☐ Solve Revers
+ e Linked List\n☐ Solve Merge Two Sorted Lists\n☐ Solve Linked List Cyc
+ le\n☐ Solve Remove Nth Node from End of List\n\nChecklist: https://githu
+ b.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-03.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bec48746-9468-541e-8c52-cb343b4c11fa@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270119T210000
+DTEND;TZID=Asia/Kolkata:20270119T223000
+SUMMARY:L4 prep · W3 Tue: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Solve Reorder List\n☐ Solve Copy List with Random Pointe
+ r\n☐ Solve Add Two Numbers\n☐ Solve Invert Binary Tree\n\nChecklist: h
+ ttps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-03.m
+ d
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1f5e8b9a-40a5-5a8a-85b0-03f8d8e6e063@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270120T210000
+DTEND;TZID=Asia/Kolkata:20270120T223000
+SUMMARY:L4 prep · W3 Wed: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Solve Maximum Depth of Binary Tree\n☐ Solve Same Tree\n
+ ☐ Solve Diameter of Binary Tree\n☐ Solve Balanced Binary Tree\n\nCheck
+ list: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/we
+ ek-03.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5eebac98-d156-5c65-b994-6cf2d21dd55e@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270121T210000
+DTEND;TZID=Asia/Kolkata:20270121T223000
+SUMMARY:L4 prep · W3 Thu: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Solve Binary Tree Level Order Traversal\n☐ Solve Binary 
+ Tree Right Side View\n☐ Solve Validate Binary Search Tree\n☐ Solve Kth
+  Smallest Element in a BST\n☐ Do one problem today in a plain editor wit
+ h no compiler\, narrating out loud\n\nChecklist: https://github.com/pathak
+ baibhav/google-l4-prep/blob/main/roadmap/week-03.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b144596-6bf3-550f-819c-46f5692ff48c@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270122T210000
+DTEND;TZID=Asia/Kolkata:20270122T223000
+SUMMARY:L4 prep · W3 Fri: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Valid Parentheses\, Min Stack\n\nChecklist: ht
+ tps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-03.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0f8d0e47-91fc-5625-b23e-75d6f7978243@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270123T100000
+DTEND;TZID=Asia/Kolkata:20270123T140000
+SUMMARY:L4 prep · W3 Sat: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Study: Trees & BSTs — TIH: Tree\, TIH: Recursion\n☐ So
+ lve Lowest Common Ancestor of a Binary Tree\n☐ Solve Construct Binary Tr
+ ee from Preorder and Inorder Traversal\n☐ Solve Binary Tree Maximum Path
+  Sum\n☐ Solve Serialize and Deserialize Binary Tree\n\nChecklist: https:
+ //github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-03.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4ab633e-9ced-52da-8042-cc65939da451@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270124T100000
+DTEND;TZID=Asia/Kolkata:20270124T130000
+SUMMARY:L4 prep · W3 Sun: Linked lists\, trees\, recursion
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-03.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -03.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bafe33a5-ae19-5922-a90f-d39b56f3663d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270125T210000
+DTEND;TZID=Asia/Kolkata:20270125T223000
+SUMMARY:L4 prep · W4 Mon: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Study: Heaps / priority queues — TIH: Heap\n☐ Solve Kt
+ h Largest Element in a Stream\n☐ Solve Last Stone Weight\n☐ Solve K Cl
+ osest Points to Origin\n☐ Solve Kth Largest Element in an Array\n\nCheck
+ list: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/we
+ ek-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0ab0afe2-9cad-52bd-a0fe-0cb044ce0169@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270126T210000
+DTEND;TZID=Asia/Kolkata:20270126T223000
+SUMMARY:L4 prep · W4 Tue: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Solve Task Scheduler\n☐ Solve Find Median from Data Stre
+ am\n☐ Solve Merge Intervals\n☐ Solve Insert Interval\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95999e4d-4420-52f1-b077-65cafc5c4073@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270127T210000
+DTEND;TZID=Asia/Kolkata:20270127T223000
+SUMMARY:L4 prep · W4 Wed: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Solve Non Overlapping Intervals\n☐ Solve Minimum Number 
+ of Arrows to Burst Balloons\n☐ Solve Car Pooling\n☐ Solve My Calendar 
+ I\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/
+ roadmap/week-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56bad97e-91e3-5795-a0ae-0e9b6e2e5e84@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270128T210000
+DTEND;TZID=Asia/Kolkata:20270128T223000
+SUMMARY:L4 prep · W4 Thu: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Solve Range Sum Query Immutable\n☐ Solve Range Sum Query
+  2D Immutable\n☐ Solve Continuous Subarray Sum\n☐ Do one problem today
+  in a plain editor with no compiler\, narrating out loud\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dac7f6dc-423a-5283-941a-45384600f29f@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270129T210000
+DTEND;TZID=Asia/Kolkata:20270129T223000
+SUMMARY:L4 prep · W4 Fri: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Reverse Linked List\, Merge Two Sorted Lists\n
+ ☐ Spaced review: re-solve 4 random problems from earlier weeks\, no AI\n
+ \nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roa
+ dmap/week-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce99e09a-79ad-55c9-9fe6-5b3a9dcb1ba7@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270130T100000
+DTEND;TZID=Asia/Kolkata:20270130T140000
+SUMMARY:L4 prep · W4 Sat: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Study: Intervals\, sorting\, prefix sums — TIH: Interval
+ \n☐ Solve Sort Colors\n☐ Solve Design Twitter\n☐ Solve Merge K Sorte
+ d Lists\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob
+ /main/roadmap/week-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e53e28fe-5e1c-575e-8508-336dd8a77df8@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270131T100000
+DTEND;TZID=Asia/Kolkata:20270131T130000
+SUMMARY:L4 prep · W4 Sun: Heaps\, intervals\, sorting tricks\, prefix sum
+ s
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-04.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -04.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2195a7bb-a92d-5ea8-a75b-39d51bb48a53@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270201T210000
+DTEND;TZID=Asia/Kolkata:20270201T223000
+SUMMARY:L4 prep · W5 Mon: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Study: Graphs: BFS / DFS / grids — TIH: Graph\, cp-algor
+ ithms: BFS\n☐ Solve Flood Fill\n☐ Solve Number of Islands\n☐ Solve M
+ ax Area of Island\n\nChecklist: https://github.com/pathakbaibhav/google-l4
+ -prep/blob/main/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b36702e1-6be5-5a1d-ac64-6ae49fda2ea9@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270202T210000
+DTEND;TZID=Asia/Kolkata:20270202T223000
+SUMMARY:L4 prep · W5 Tue: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Solve Clone Graph\n☐ Solve Number of Provinces\n☐ Solv
+ e Keys and Rooms\n\nChecklist: https://github.com/pathakbaibhav/google-l4-
+ prep/blob/main/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd9220b5-4bb3-5a9b-a3ab-5a572d22167e@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270203T210000
+DTEND;TZID=Asia/Kolkata:20270203T223000
+SUMMARY:L4 prep · W5 Wed: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Solve Rotting Oranges\n☐ Solve 01 Matrix\n☐ Solve Paci
+ fic Atlantic Water Flow\n\nChecklist: https://github.com/pathakbaibhav/goo
+ gle-l4-prep/blob/main/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a61c6c0-bdf6-55d6-9022-9e9410fa070d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270204T210000
+DTEND;TZID=Asia/Kolkata:20270204T223000
+SUMMARY:L4 prep · W5 Thu: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Solve Surrounded Regions\n☐ Solve Shortest Path in Binar
+ y Matrix\n☐ Solve Open the Lock\n☐ Do one problem today in a plain edi
+ tor with no compiler\, narrating out loud\n\nChecklist: https://github.com
+ /pathakbaibhav/google-l4-prep/blob/main/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cbeb0005-8fc2-5a99-9323-606bf8d99d53@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270205T210000
+DTEND;TZID=Asia/Kolkata:20270205T223000
+SUMMARY:L4 prep · W5 Fri: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Kth Largest Element in a Stream\, Last Stone W
+ eight\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/m
+ ain/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd163f7b-027d-5ecb-ab2e-ded42d42ca13@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270206T100000
+DTEND;TZID=Asia/Kolkata:20270206T140000
+SUMMARY:L4 prep · W5 Sat: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Solve As Far from Land As Possible\n☐ Solve Snakes and L
+ adders\n☐ Solve Word Ladder\n\nChecklist: https://github.com/pathakbaibh
+ av/google-l4-prep/blob/main/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdfda358-5c8f-5a05-a300-f8c8b513e2e7@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270207T100000
+DTEND;TZID=Asia/Kolkata:20270207T130000
+SUMMARY:L4 prep · W5 Sun: Graphs: BFS\, DFS\, connected components\, grid
+ s
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-05.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -05.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:547822b4-ecac-5122-b52c-9f266a14f7d0@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270208T210000
+DTEND;TZID=Asia/Kolkata:20270208T223000
+SUMMARY:L4 prep · W6 Mon: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Study: Topo sort\, union-find\, Dijkstra — cp-algorithms
+ : Topological sort\, cp-algorithms: Disjoint set union\, cp-algorithms: Di
+ jkstra\n☐ Solve Course Schedule\n☐ Solve Course Schedule II\n☐ Solve
+  Find Eventual Safe States\n\nChecklist: https://github.com/pathakbaibhav/
+ google-l4-prep/blob/main/roadmap/week-06.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e3af0cbd-323d-5506-8225-10702d63834f@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270209T210000
+DTEND;TZID=Asia/Kolkata:20270209T223000
+SUMMARY:L4 prep · W6 Tue: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Solve Minimum Height Trees\n☐ Solve Redundant Connection
+ \n☐ Solve Accounts Merge\n\nChecklist: https://github.com/pathakbaibhav/
+ google-l4-prep/blob/main/roadmap/week-06.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7c57cb6e-e2ea-5446-a413-13cf734f757a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270210T210000
+DTEND;TZID=Asia/Kolkata:20270210T223000
+SUMMARY:L4 prep · W6 Wed: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Solve Most Stones Removed with Same Row or Column\n☐ Sol
+ ve Evaluate Division\n☐ Solve Network Delay Time\n\nChecklist: https://g
+ ithub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-06.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccad571a-d82e-5608-87c2-f65346e80784@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270211T210000
+DTEND;TZID=Asia/Kolkata:20270211T223000
+SUMMARY:L4 prep · W6 Thu: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Solve Path with Minimum Effort\n☐ Solve Cheapest Flights
+  within K Stops\n☐ Solve Min Cost to Connect All Points\n☐ Do one prob
+ lem today in a plain editor with no compiler\, narrating out loud\n\nCheck
+ list: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/we
+ ek-06.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ed04ba-35ca-5cc0-9fc4-ff6fe54c3249@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270212T210000
+DTEND;TZID=Asia/Kolkata:20270212T223000
+SUMMARY:L4 prep · W6 Fri: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Flood Fill\, Number of Islands\n☐ Spaced rev
+ iew: re-solve 4 random problems from earlier weeks\, no AI\n\nChecklist: h
+ ttps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-06.m
+ d
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3538319f-04ad-5919-b269-05db619cdf4b@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270213T100000
+DTEND;TZID=Asia/Kolkata:20270213T140000
+SUMMARY:L4 prep · W6 Sat: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Solve Swim in Rising Water\n☐ Solve Parallel Courses III
+ \n☐ Solve Reconstruct Itinerary\n☐ System design: Building blocks: sca
+ ling\, load balancing\, caching\, numbers to know — Hello Interview: Sys
+ tem Design in a Hurry\, Hello Interview: Caching\, Hello Interview: Number
+ s to know\, System Design Primer (GitHub)\n\nChecklist: https://github.com
+ /pathakbaibhav/google-l4-prep/blob/main/roadmap/week-06.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:900dec1f-a84c-5ce8-8a1a-76c31d05a7e9@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270214T100000
+DTEND;TZID=Asia/Kolkata:20270214T130000
+SUMMARY:L4 prep · W6 Sun: Topological sort\, union-find\, Dijkstra\, shor
+ test paths
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-06.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -06.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc368a32-d2d3-5cbf-89ab-8d693c2316ff@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270215T210000
+DTEND;TZID=Asia/Kolkata:20270215T223000
+SUMMARY:L4 prep · W7 Mon: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Study: Dynamic programming I (1D\, knapsack) — TIH: Dyna
+ mic programming\n☐ Solve Climbing Stairs\n☐ Solve Min Cost Climbing St
+ airs\n☐ Solve House Robber\n\nChecklist: https://github.com/pathakbaibha
+ v/google-l4-prep/blob/main/roadmap/week-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:23e84b26-4358-5a1c-b337-eaa255db4f9d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270216T210000
+DTEND;TZID=Asia/Kolkata:20270216T223000
+SUMMARY:L4 prep · W7 Tue: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Solve House Robber II\n☐ Solve Longest Palindromic Subst
+ ring\n☐ Solve Palindromic Substrings\n\nChecklist: https://github.com/pa
+ thakbaibhav/google-l4-prep/blob/main/roadmap/week-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5fe766e5-7b94-5ea6-ae8c-0d28b5e90c92@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270217T210000
+DTEND;TZID=Asia/Kolkata:20270217T223000
+SUMMARY:L4 prep · W7 Wed: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Solve Decode Ways\n☐ Solve Coin Change\n☐ Solve Maximu
+ m Product Subarray\n\nChecklist: https://github.com/pathakbaibhav/google-l
+ 4-prep/blob/main/roadmap/week-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb3d9dc9-240d-5d37-a19e-c5fc8552d40f@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270218T210000
+DTEND;TZID=Asia/Kolkata:20270218T223000
+SUMMARY:L4 prep · W7 Thu: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Solve Word Break\n☐ Solve Longest Increasing Subsequence
+ \n☐ Solve Partition Equal Subset Sum\n☐ Do one problem today in a plai
+ n editor with no compiler\, narrating out loud\n\nChecklist: https://githu
+ b.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60215265-ce38-5245-840b-e7b6eff33d53@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270219T210000
+DTEND;TZID=Asia/Kolkata:20270219T223000
+SUMMARY:L4 prep · W7 Fri: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Course Schedule\, Course Schedule II\n\nCheckl
+ ist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/wee
+ k-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f26438b6-a715-511c-a5ee-93be7f31c605@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270220T100000
+DTEND;TZID=Asia/Kolkata:20270220T140000
+SUMMARY:L4 prep · W7 Sat: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Solve Coin Change II\n☐ Solve Target Sum\n☐ Solve Comb
+ ination Sum IV\n☐ System design: Databases: SQL vs NoSQL\, indexing\, re
+ plication\, sharding\, CAP — Hello Interview: Data modeling\, Hello Inte
+ rview: DB indexing\, Hello Interview: Sharding\, Hello Interview: Consiste
+ nt hashing\, Hello Interview: CAP theorem\n\nChecklist: https://github.com
+ /pathakbaibhav/google-l4-prep/blob/main/roadmap/week-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b7cde10-e69c-56dd-9ba2-58c26fe7c3a3@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270221T100000
+DTEND;TZID=Asia/Kolkata:20270221T130000
+SUMMARY:L4 prep · W7 Sun: Dynamic programming I: 1D\, knapsack\, subseque
+ nces
+DESCRIPTION:☐ Catch-up / rest. Sleep matters.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-07.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -07.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c76674ea-9415-5f4a-b08e-1afe8d525d0e@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270222T210000
+DTEND;TZID=Asia/Kolkata:20270222T223000
+SUMMARY:L4 prep · W8 Mon: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ Study: Dynamic programming II (2D\, intervals) — TIH: Dy
+ namic programming\n☐ Solve Unique Paths\n☐ Solve Longest Common Subseq
+ uence\n☐ Solve Best Time to Buy and Sell Stock with Cooldown\n\nChecklis
+ t: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-
+ 08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8caa8ff9-b257-50ca-9cb7-c8013b5ea404@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270223T210000
+DTEND;TZID=Asia/Kolkata:20270223T223000
+SUMMARY:L4 prep · W8 Tue: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ Solve Edit Distance\n☐ Solve Interleaving String\n☐ So
+ lve Subsets\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/
+ blob/main/roadmap/week-08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eebc52bd-5770-50d9-ba39-6ae9abcc007a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270224T210000
+DTEND;TZID=Asia/Kolkata:20270224T223000
+SUMMARY:L4 prep · W8 Wed: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ Solve Combination Sum\n☐ Solve Permutations\n☐ Solve W
+ ord Search\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/b
+ lob/main/roadmap/week-08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4b63ff-261a-5b1f-9662-ea4b4ef79387@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270225T210000
+DTEND;TZID=Asia/Kolkata:20270225T223000
+SUMMARY:L4 prep · W8 Thu: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ Solve Palindrome Partitioning\n☐ Solve N Queens\n☐ Sol
+ ve Implement Trie Prefix Tree\n☐ Do one problem today in a plain editor 
+ with no compiler\, narrating out loud\n\nChecklist: https://github.com/pat
+ hakbaibhav/google-l4-prep/blob/main/roadmap/week-08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b40025a-ed80-5eeb-8038-a639e8dbe4ea@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270226T210000
+DTEND;TZID=Asia/Kolkata:20270226T223000
+SUMMARY:L4 prep · W8 Fri: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Climbing Stairs\, Min Cost Climbing Stairs\n
+ ☐ Spaced review: re-solve 4 random problems from earlier weeks\, no AI\n
+ \nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roa
+ dmap/week-08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:541542b5-cabb-5eb4-890c-8ab5426b55fc@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270227T100000
+DTEND;TZID=Asia/Kolkata:20270227T140000
+SUMMARY:L4 prep · W8 Sat: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ Study: Backtracking & tries — TIH: Recursion\, TIH: Trie
+ \n☐ Solve Design Add and Search Words Data Structure\n☐ Solve Word Sea
+ rch II\n☐ Solve Burst Balloons\n☐ System design: Design #1: URL shorte
+ ner — Hello Interview: Bitly\n☐ Do the design yourself in 45 min on pa
+ per first\, THEN read the breakdown and diff\n\nChecklist: https://github.
+ com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e89116-28cd-5772-ba97-2fc1e2aae0aa@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270228T100000
+DTEND;TZID=Asia/Kolkata:20270228T130000
+SUMMARY:L4 prep · W8 Sun: Dynamic programming II + backtracking + tries
+DESCRIPTION:☐ 45-min code comprehension drill on google/leveldb: explain
+  how the skiplist memtable works (db/skiplist.h). Then use an AI assistant
+  openly: hypothesis → narrow prompt → verify by reading/testing → ac
+ cept or reject with a reason. Narrate out loud.\n\nChecklist: https://gith
+ ub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-08.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -08.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d9f651d-8a80-549c-855b-7956026d6a12@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270301T210000
+DTEND;TZID=Asia/Kolkata:20270301T223000
+SUMMARY:L4 prep · W9 Mon: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ Study: Design-a-class / Google-style follow-ups — TIH: H
+ ash table\n☐ Solve LRU Cache\n☐ Solve Insert Delete Getrandom O(1)\n
+ ☐ Solve Snapshot Array\n\nChecklist: https://github.com/pathakbaibhav/go
+ ogle-l4-prep/blob/main/roadmap/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99629733-1d1d-530c-975a-6b9db390286d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270302T210000
+DTEND;TZID=Asia/Kolkata:20270302T223000
+SUMMARY:L4 prep · W9 Tue: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ Solve Design Underground System\n☐ Solve Flatten Nested 
+ List Iterator\n☐ Solve Peeking Iterator\n\nChecklist: https://github.com
+ /pathakbaibhav/google-l4-prep/blob/main/roadmap/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acc1cf1d-e8dc-559b-8ced-1e4112d233dd@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270303T210000
+DTEND;TZID=Asia/Kolkata:20270303T223000
+SUMMARY:L4 prep · W9 Wed: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ Solve Stock Price Fluctuation\n☐ Solve My Calendar II\n
+ ☐ Custom Google-style drill (reported in a 2026 Bangalore L4 loop): an i
+ nfinite stream of (timestamp\, message) logs\; forward a message only if t
+ he same message wasn't sent in the last 10 s. Solve it\, then add follow-u
+ ps yourself: memory-bounded? out-of-order timestamps? multiple threads? As
+ k an AI to play interviewer.\n\nChecklist: https://github.com/pathakbaibha
+ v/google-l4-prep/blob/main/roadmap/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a2bb0dc2-51fa-58d9-ad68-42ce691b7902@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270304T210000
+DTEND;TZID=Asia/Kolkata:20270304T223000
+SUMMARY:L4 prep · W9 Thu: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ Solve Maximum Frequency Stack\n☐ Solve LFU Cache\n☐ Do
+  one problem today in a plain editor with no compiler\, narrating out loud
+ \n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/r
+ oadmap/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56e62857-a1f9-5e46-a025-946cd3ee9318@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270305T210000
+DTEND;TZID=Asia/Kolkata:20270305T223000
+SUMMARY:L4 prep · W9 Fri: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Unique Paths\, Longest Common Subsequence\n\nC
+ hecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadma
+ p/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01bf6a9c-cfa6-53e9-b900-c75d9c7ac4e9@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270306T100000
+DTEND;TZID=Asia/Kolkata:20270306T140000
+SUMMARY:L4 prep · W9 Sat: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ Solve All Oone Data Structure\n☐ Solve Range Module\n☐
+  System design: Design #2: Distributed rate limiter — Hello Interview: R
+ ate limiter\n☐ Do the design yourself in 45 min on paper first\, THEN re
+ ad the breakdown and diff\n\nChecklist: https://github.com/pathakbaibhav/g
+ oogle-l4-prep/blob/main/roadmap/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5eee6f9c-91bc-5abb-806f-3c7f09abfed2@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270307T100000
+DTEND;TZID=Asia/Kolkata:20270307T130000
+SUMMARY:L4 prep · W9 Sun: Google-flavoured: design-a-class\, streams\, fo
+ llow-up chains
+DESCRIPTION:☐ 45-min code comprehension drill on yhirose/cpp-httplib: tr
+ ace one GET request end to end. Then use an AI assistant openly: hypothesi
+ s → narrow prompt → verify by reading/testing → accept or reject wit
+ h a reason. Narrate out loud.\n☐ G&L: list 10 story candidates (ownershi
+ p\, conflict\, ambiguity\, failure\, helping others\, pushback with data\,
+  fast learning\, changing course). Write 4 in STAR with a measurable resul
+ t. Guide\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blo
+ b/main/roadmap/week-09.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -09.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f369a516-0bdf-5026-988a-4666403614be@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270308T210000
+DTEND;TZID=Asia/Kolkata:20270308T223000
+SUMMARY:L4 prep · W10 Mon: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ Study: Matrix\, math & bit manipulation — TIH: Matrix\, 
+ TIH: Binary\, TIH: Math\n☐ Solve Rotate Image\n☐ Solve Spiral Matrix\n
+ ☐ Solve Set Matrix Zeroes\n\nChecklist: https://github.com/pathakbaibhav
+ /google-l4-prep/blob/main/roadmap/week-10.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7f7cf0be-2cfc-549e-8223-3c418df7b732@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270309T210000
+DTEND;TZID=Asia/Kolkata:20270309T223000
+SUMMARY:L4 prep · W10 Tue: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ Solve Number of 1 Bits\n☐ Solve Counting Bits\n☐ Solve
+  Missing Number\n\nChecklist: https://github.com/pathakbaibhav/google-l4-p
+ rep/blob/main/roadmap/week-10.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d507dcaf-7c20-5f3e-8016-7478b4d809bf@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270310T210000
+DTEND;TZID=Asia/Kolkata:20270310T223000
+SUMMARY:L4 prep · W10 Wed: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ Solve Reverse Bits\n☐ Solve Happy Number\n\nChecklist: h
+ ttps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-10.m
+ d
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b5e55df-860e-5461-9c6b-b51d5740713e@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270311T210000
+DTEND;TZID=Asia/Kolkata:20270311T223000
+SUMMARY:L4 prep · W10 Thu: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ Solve Plus One\n☐ Solve Pow(x\, n)\n☐ Do one problem t
+ oday in a plain editor with no compiler\, narrating out loud\n\nChecklist:
+  https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-10
+ .md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32d12af7-d1cd-5a61-8bdf-a5f3d6213fa5@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270312T210000
+DTEND;TZID=Asia/Kolkata:20270312T223000
+SUMMARY:L4 prep · W10 Fri: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): LRU Cache\, Insert Delete Getrandom O(1)\n☐ 
+ Spaced review: re-solve 4 random problems from earlier weeks\, no AI\n\nCh
+ ecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap
+ /week-10.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e99257f8-fad6-5f13-911b-7c9b0827b0d1@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270313T100000
+DTEND;TZID=Asia/Kolkata:20270313T140000
+SUMMARY:L4 prep · W10 Sat: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ Solve Multiply Strings\n☐ Solve Sum of Two Integers\n☐
+  System design: Design #3: Metrics / log pipeline + notification system 
+ — Hello Interview: Metrics monitoring\, Hello Interview: Notification sy
+ stem\n☐ Do the design yourself in 45 min on paper first\, THEN read the 
+ breakdown and diff\n\nChecklist: https://github.com/pathakbaibhav/google-l
+ 4-prep/blob/main/roadmap/week-10.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08fed5a1-3c54-5d84-802c-007ef9ff945d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270314T100000
+DTEND;TZID=Asia/Kolkata:20270314T130000
+SUMMARY:L4 prep · W10 Sun: Matrix\, math & bit manipulation (+ spaced rev
+ iew)
+DESCRIPTION:☐ 45-min code comprehension drill on gabime/spdlog: explain 
+ async logging\; find one possible bottleneck. Then use an AI assistant ope
+ nly: hypothesis → narrow prompt → verify by reading/testing → accept
+  or reject with a reason. Narrate out loud.\n☐ G&L: write 4–6 more STA
+ R stories. Read each aloud in under 2 minutes.\n\nChecklist: https://githu
+ b.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-10.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -10.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:decfc202-92c8-5c9a-a394-6de973e35380@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270315T210000
+DTEND;TZID=Asia/Kolkata:20270315T223000
+SUMMARY:L4 prep · W11 Mon: Greedy + hard problems
+DESCRIPTION:☐ Study: Greedy + hard problems — TIH: Study cheatsheet\n
+ ☐ Solve Maximum Subarray\n☐ Solve Jump Game\n☐ Solve Jump Game II\n\
+ nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/road
+ map/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b1f2dff-da4f-5f04-be42-6ec697fa90a0@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270316T210000
+DTEND;TZID=Asia/Kolkata:20270316T223000
+SUMMARY:L4 prep · W11 Tue: Greedy + hard problems
+DESCRIPTION:☐ Solve Gas Station\n☐ Solve Hand of Straights\n☐ Solve 
+ Partition Labels\n\nChecklist: https://github.com/pathakbaibhav/google-l4-
+ prep/blob/main/roadmap/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:53c769a0-56dd-5aba-b2d6-39e7b9ee945d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270317T210000
+DTEND;TZID=Asia/Kolkata:20270317T223000
+SUMMARY:L4 prep · W11 Wed: Greedy + hard problems
+DESCRIPTION:☐ Solve Valid Parenthesis String\n☐ Solve Merge Triplets t
+ o Form Target Triplet\n\nChecklist: https://github.com/pathakbaibhav/googl
+ e-l4-prep/blob/main/roadmap/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b9a66e4-0e22-51ee-b9ab-34cd33274334@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270318T210000
+DTEND;TZID=Asia/Kolkata:20270318T223000
+SUMMARY:L4 prep · W11 Thu: Greedy + hard problems
+DESCRIPTION:☐ Solve Longest Valid Parentheses\n☐ Solve Maximum Profit 
+ in Job Scheduling\n☐ Do one problem today in a plain editor with no comp
+ iler\, narrating out loud\n\nChecklist: https://github.com/pathakbaibhav/g
+ oogle-l4-prep/blob/main/roadmap/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a6e71551-e599-5fd0-b907-9d1091fa9edf@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270319T210000
+DTEND;TZID=Asia/Kolkata:20270319T223000
+SUMMARY:L4 prep · W11 Fri: Greedy + hard problems
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Rotate Image\, Spiral Matrix\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2824175b-b09a-5b7b-9755-418138bc5c56@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270320T100000
+DTEND;TZID=Asia/Kolkata:20270320T140000
+SUMMARY:L4 prep · W11 Sat: Greedy + hard problems
+DESCRIPTION:☐ Solve Count of Smaller Numbers After Self\n☐ Solve The S
+ kyline Problem\n☐ System design: Design #4: News feed + distributed cach
+ e — Hello Interview: FB news feed\, Hello Interview: Distributed cache\n
+ ☐ Do the design yourself in 45 min on paper first\, THEN read the breakd
+ own and diff\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep
+ /blob/main/roadmap/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b056e5bb-38fa-5b71-9dbc-601e00cf25b4@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270321T100000
+DTEND;TZID=Asia/Kolkata:20270321T130000
+SUMMARY:L4 prep · W11 Sun: Greedy + hard problems
+DESCRIPTION:☐ 45-min code comprehension drill on google/leveldb: read ut
+ il/cache.cc (LRU cache) and compare with your own LRU. Then use an AI assi
+ stant openly: hypothesis → narrow prompt → verify by reading/testing 
+ → accept or reject with a reason. Narrate out loud.\n☐ G&L technical d
+ eep-dive: 5-minute architecture walkthrough of project #1 (components\, wh
+ y\, bottlenecks\, what you'd change). Have an AI ask you 'why?' 4 levels d
+ eep. Strip anything confidential.\n\nChecklist: https://github.com/pathakb
+ aibhav/google-l4-prep/blob/main/roadmap/week-11.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -11.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81eb0fdb-82d6-52b2-ad2e-afb04dc49cb3@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270322T210000
+DTEND;TZID=Asia/Kolkata:20270322T223000
+SUMMARY:L4 prep · W12 Mon: Advanced + mixed Google-style practice
+DESCRIPTION:☐ Study: Segment trees & advanced — cp-algorithms: Segment
+  tree\n☐ Solve Range Sum Query Mutable\n☐ Solve My Calendar III\n\nChe
+ cklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/
+ week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c04f8587-6ce3-5695-91c1-b99e25416b1c@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270323T210000
+DTEND;TZID=Asia/Kolkata:20270323T223000
+SUMMARY:L4 prep · W12 Tue: Advanced + mixed Google-style practice
+DESCRIPTION:☐ Solve Longest Increasing Path in a Matrix\n☐ Solve Bus R
+ outes\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/m
+ ain/roadmap/week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38e52b14-fb02-594a-941d-754d242a1cd9@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270324T210000
+DTEND;TZID=Asia/Kolkata:20270324T223000
+SUMMARY:L4 prep · W12 Wed: Advanced + mixed Google-style practice
+DESCRIPTION:☐ Solve Minimum Number of Refueling Stops\n\nChecklist: http
+ s://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebd49cb8-01fd-56e5-8146-0146dec9921b@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270325T210000
+DTEND;TZID=Asia/Kolkata:20270325T223000
+SUMMARY:L4 prep · W12 Thu: Advanced + mixed Google-style practice
+DESCRIPTION:☐ Solve Sliding Puzzle\n☐ Do one problem today in a plain 
+ editor with no compiler\, narrating out loud\n\nChecklist: https://github.
+ com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1e13f76-b9b4-5a13-b960-3da163f97c9a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270326T210000
+DTEND;TZID=Asia/Kolkata:20270326T223000
+SUMMARY:L4 prep · W12 Fri: Advanced + mixed Google-style practice
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Maximum Subarray\, Jump Game\n☐ Spaced revie
+ w: re-solve 4 random problems from earlier weeks\, no AI\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17101724-4ac7-55c6-89ed-275279077319@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270327T100000
+DTEND;TZID=Asia/Kolkata:20270327T140000
+SUMMARY:L4 prep · W12 Sat: Advanced + mixed Google-style practice
+DESCRIPTION:☐ Solve Trapping Rain Water\n☐ Solve Sliding Window Maximu
+ m\n☐ System design: NALSD: put real numbers on a design (machines\, band
+ width\, failures) — Google SRE workbook: Non-abstract large system desig
+ n\, Hello Interview: Numbers to know\n☐ Do the design yourself in 45 min
+  on paper first\, THEN read the breakdown and diff\n\nChecklist: https://g
+ ithub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:add49802-89a5-51cd-92c8-eb3ef934b816@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270328T100000
+DTEND;TZID=Asia/Kolkata:20270328T130000
+SUMMARY:L4 prep · W12 Sun: Advanced + mixed Google-style practice
+DESCRIPTION:☐ 45-min code comprehension drill on redis/redis: read src/d
+ ict.c: how incremental rehashing works. Then use an AI assistant openly: h
+ ypothesis → narrow prompt → verify by reading/testing → accept or re
+ ject with a reason. Narrate out loud.\n☐ G&L technical deep-dive: walkth
+ roughs for projects #2 and #3\, same drill.\n☐ Human mock interview #1 (
+ coding)\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob
+ /main/roadmap/week-12.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -12.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d25129c-20fb-5605-9b3e-f9cf8acf0825@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270329T210000
+DTEND;TZID=Asia/Kolkata:20270329T223000
+SUMMARY:L4 prep · W13 Mon: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ Study: Greedy + hard problems — TIH: Study cheatsheet\n
+ ☐ Solve Next Permutation\n☐ Solve Decode String\n\nChecklist: https://
+ github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1f594f1f-f47a-5182-98b9-ed3cb27911f9@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270330T210000
+DTEND;TZID=Asia/Kolkata:20270330T223000
+SUMMARY:L4 prep · W13 Tue: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ Solve Asteroid Collision\n☐ Solve Find All Anagrams in a
+  String\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob
+ /main/roadmap/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15b38178-0bd6-521f-8e7e-da2cf5759b24@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270331T210000
+DTEND;TZID=Asia/Kolkata:20270331T223000
+SUMMARY:L4 prep · W13 Wed: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ Solve Longest Palindromic Subsequence\n☐ Human mock inte
+ rview (coding) — friend\, colleague or interviewing.io\n\nChecklist: htt
+ ps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e38ce69-c780-59f7-b23e-fe6b6280f849@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270401T210000
+DTEND;TZID=Asia/Kolkata:20270401T223000
+SUMMARY:L4 prep · W13 Thu: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ Solve Minimum Path Sum\n☐ Do one problem today in a plai
+ n editor with no compiler\, narrating out loud\n\nChecklist: https://githu
+ b.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f773958a-a442-5fbb-ab77-67830ccd119a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270402T210000
+DTEND;TZID=Asia/Kolkata:20270402T223000
+SUMMARY:L4 prep · W13 Fri: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ Review mistakes log\; add today's lessons\n☐ Unaided re-
+ solve (blank page\, no AI): Range Sum Query Mutable\, My Calendar III\n\nC
+ hecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadma
+ p/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa710767-0d5e-50f5-9de2-efb20a269a41@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270403T100000
+DTEND;TZID=Asia/Kolkata:20270403T140000
+SUMMARY:L4 prep · W13 Sat: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ Solve Regular Expression Matching\n☐ Solve Word Ladder I
+ I\n☐ System design: Design #5 with NALSD numbers: web crawler + top-K 
+ — Hello Interview: Web crawler\, Hello Interview: Top K\n☐ Do the desi
+ gn yourself in 45 min on paper first\, THEN read the breakdown and diff\n\
+ nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/road
+ map/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb32138-3008-5719-9752-ca52956ae953@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270404T100000
+DTEND;TZID=Asia/Kolkata:20270404T130000
+SUMMARY:L4 prep · W13 Sun: Mixed timed practice (mock season starts)
+DESCRIPTION:☐ 45-min code comprehension drill on psf/requests: trace Ses
+ sion.request and suggest one optimisation. Then use an AI assistant openly
+ : hypothesis → narrow prompt → verify by reading/testing → accept or
+  reject with a reason. Narrate out loud.\n☐ Behavioural mock with a frie
+ nd or an AI interviewer\; refine weak stories.\n☐ Human mock interview (
+ system design)\n\nChecklist: https://github.com/pathakbaibhav/google-l4-pr
+ ep/blob/main/roadmap/week-13.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -13.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7890289d-a9ce-549c-b538-9bfef5bc3c52@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270405T210000
+DTEND;TZID=Asia/Kolkata:20270405T223000
+SUMMARY:L4 prep · W14 Mon: Simulation & stamina
+DESCRIPTION:☐ Re-solve 3 problems from your two weakest topics (mistakes
+  log)\n\nChecklist: https://github.com/pathakbaibhav/google-l4-prep/blob/m
+ ain/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab0042d4-926b-5583-9b33-588fe59c36af@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270406T210000
+DTEND;TZID=Asia/Kolkata:20270406T223000
+SUMMARY:L4 prep · W14 Tue: Simulation & stamina
+DESCRIPTION:☐ Timed set: 2 unseen mediums in 50 min\, narrated\n☐ Solv
+ e Minimum Window Substring\n\nChecklist: https://github.com/pathakbaibhav/
+ google-l4-prep/blob/main/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c557e302-ef11-5b17-b277-0a4fa5c9341e@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270407T210000
+DTEND;TZID=Asia/Kolkata:20270407T223000
+SUMMARY:L4 prep · W14 Wed: Simulation & stamina
+DESCRIPTION:☐ System design rehearsal: redo your weakest design in 45 mi
+ n with NALSD numbers\n\nChecklist: https://github.com/pathakbaibhav/google
+ -l4-prep/blob/main/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:121c12eb-a260-5fcc-a0cd-5699481b6a30@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270408T210000
+DTEND;TZID=Asia/Kolkata:20270408T223000
+SUMMARY:L4 prep · W14 Thu: Simulation & stamina
+DESCRIPTION:☐ Whiteboard/paper session: 2 problems handwritten in C++\, 
+ explaining to a friend\n\nChecklist: https://github.com/pathakbaibhav/goog
+ le-l4-prep/blob/main/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0dd8c31-e894-576a-abbb-f49e7f6187b5@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270409T210000
+DTEND;TZID=Asia/Kolkata:20270409T223000
+SUMMARY:L4 prep · W14 Fri: Simulation & stamina
+DESCRIPTION:☐ Mistakes log review\; rest early\n\nChecklist: https://git
+ hub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb446568-7c1e-57c9-b623-ee629b8783f2@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270410T100000
+DTEND;TZID=Asia/Kolkata:20270410T140000
+SUMMARY:L4 prep · W14 Sat: Simulation & stamina
+DESCRIPTION:☐ FULL LOOP DAY: 4 × 45-min rounds back to back (2 coding\,
+  1 design\, 1 G&L) — get at least 1–2 run by humans\n\nChecklist: http
+ s://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acd4a56b-d02c-5b09-afda-ffecb56bf8d1@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270411T100000
+DTEND;TZID=Asia/Kolkata:20270411T130000
+SUMMARY:L4 prep · W14 Sun: Simulation & stamina
+DESCRIPTION:☐ Behavioural mock with a human\n☐ Write down feedback fro
+ m the loop day\; pick next week's weak spots\n\nChecklist: https://github.
+ com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-14.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -14.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11509107-2c7a-533f-a0c8-d8bb8575937a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270412T210000
+DTEND;TZID=Asia/Kolkata:20270412T223000
+SUMMARY:L4 prep · W15 Mon: Weak-spot sprint
+DESCRIPTION:☐ Weak topic #1: study notes + 3 problems\n\nChecklist: http
+ s://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb5b26e-8049-5691-8a93-f9a5677cdd5a@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270413T210000
+DTEND;TZID=Asia/Kolkata:20270413T223000
+SUMMARY:L4 prep · W15 Tue: Weak-spot sprint
+DESCRIPTION:☐ Weak topic #1: 3 more problems\, timed\n\nChecklist: https
+ ://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:050be4f8-fcf2-55de-ab86-f3a63b8b1a80@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270414T210000
+DTEND;TZID=Asia/Kolkata:20270414T223000
+SUMMARY:L4 prep · W15 Wed: Weak-spot sprint
+DESCRIPTION:☐ Human mock interview #3 (coding)\n\nChecklist: https://git
+ hub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f764796d-b839-5d6c-b69c-4eb842e08cbd@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270415T210000
+DTEND;TZID=Asia/Kolkata:20270415T223000
+SUMMARY:L4 prep · W15 Thu: Weak-spot sprint
+DESCRIPTION:☐ Weak topic #2: study notes + 3 problems\n\nChecklist: http
+ s://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b87072b1-8462-5488-9199-bc036c8097c7@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270416T210000
+DTEND;TZID=Asia/Kolkata:20270416T223000
+SUMMARY:L4 prep · W15 Fri: Weak-spot sprint
+DESCRIPTION:☐ Weak topic #2: 3 problems\, timed\n\nChecklist: https://gi
+ thub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c52ac77-dee7-543e-88d9-0fb5b6026b59@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270417T100000
+DTEND;TZID=Asia/Kolkata:20270417T140000
+SUMMARY:L4 prep · W15 Sat: Weak-spot sprint
+DESCRIPTION:☐ Human mock interview #4 (coding) + one whiteboard session\
+ n☐ AI-assisted drill: debug an unfamiliar repo with an assistant\, narra
+ ting validation\n\nChecklist: https://github.com/pathakbaibhav/google-l4-p
+ rep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e426415f-13e2-5b86-9406-bb3f7d7313de@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270418T100000
+DTEND;TZID=Asia/Kolkata:20270418T130000
+SUMMARY:L4 prep · W15 Sun: Weak-spot sprint
+DESCRIPTION:☐ Final pass on G&L stories and project walkthroughs\n☐ Go
+  through the readiness checklist in the README\n\nChecklist: https://githu
+ b.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-15.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -15.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cae92450-d813-50aa-818a-98c29bda8562@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270419T210000
+DTEND;TZID=Asia/Kolkata:20270419T223000
+SUMMARY:L4 prep · W16 Mon: Taper & interview
+DESCRIPTION:☐ Light: re-solve 2 favourite problems\n\nChecklist: https:/
+ /github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-16.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:323cbd23-a6e5-59e2-b5e7-cea89613d9b5@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270420T210000
+DTEND;TZID=Asia/Kolkata:20270420T223000
+SUMMARY:L4 prep · W16 Tue: Taper & interview
+DESCRIPTION:☐ Light: 1 medium\, timed\, narrated\n\nChecklist: https://g
+ ithub.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-16.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04262c71-cd40-5037-a3bd-69ca11d0aa3c@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270421T210000
+DTEND;TZID=Asia/Kolkata:20270421T223000
+SUMMARY:L4 prep · W16 Wed: Taper & interview
+DESCRIPTION:☐ Re-read STAR stories and walkthroughs aloud\n\nChecklist: 
+ https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-16.
+ md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04edb27d-9a8a-5498-9d18-a02841079cfb@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270422T210000
+DTEND;TZID=Asia/Kolkata:20270422T223000
+SUMMARY:L4 prep · W16 Thu: Taper & interview
+DESCRIPTION:☐ Light: 1 problem\; review the interview-day tactics\n\nChe
+ cklist: https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/
+ week-16.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aae82591-feff-57db-b12b-14da9c902e2b@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270423T210000
+DTEND;TZID=Asia/Kolkata:20270423T223000
+SUMMARY:L4 prep · W16 Fri: Taper & interview
+DESCRIPTION:☐ Rest. Check logistics for in-person rounds\n\nChecklist: h
+ ttps://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week-16.m
+ d
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:74c5e27d-4c7d-55e7-b37d-d622a0faa7ba@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270424T100000
+DTEND;TZID=Asia/Kolkata:20270424T140000
+SUMMARY:L4 prep · W16 Sat: Taper & interview
+DESCRIPTION:☐ Rest\n\nChecklist: https://github.com/pathakbaibhav/google
+ -l4-prep/blob/main/roadmap/week-16.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bd8c3e9-5b48-5712-bdaa-666dbfd1bf7d@google-l4-prep
+DTSTAMP:20261228T151952Z
+DTSTART;TZID=Asia/Kolkata:20270425T100000
+DTEND;TZID=Asia/Kolkata:20270425T130000
+SUMMARY:L4 prep · W16 Sun: Taper & interview
+DESCRIPTION:☐ Rest — you're ready\n\nChecklist: https://github.com/pat
+ hakbaibhav/google-l4-prep/blob/main/roadmap/week-16.md
+URL:https://github.com/pathakbaibhav/google-l4-prep/blob/main/roadmap/week
+ -16.md
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L4 prep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
