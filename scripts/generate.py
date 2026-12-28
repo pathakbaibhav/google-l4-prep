@@ -393,19 +393,19 @@ def write_site(out, weeks, start, repo):
                    "end": date_for(start, n, "Sun").isoformat(), "days": ds})
     R = []
     for key, (nm, links, q) in TOPICS.items():
-        R.append({"title": nm, "links": [list(l) for l in links] + [["Videos", yt(q)]]})
-    R.append({"title": "System design (L4 / NALSD)", "links": [
+        R.append({"cat": "DSA", "title": nm, "links": [list(l) for l in links] + [["Videos", yt(q)]]})
+    R.append({"cat": "System design", "title": "System design (L4 / NALSD)", "links": [
         ["Hello Interview: System Design in a Hurry", HI + "in-a-hurry/introduction"],
         ["Google SRE: Non-abstract large system design", "https://sre.google/workbook/non-abstract-design/"],
         ["System Design Primer", "https://github.com/donnemartin/system-design-primer"],
         ["Latency numbers every programmer should know", "https://gist.github.com/jboner/2841832"],
         ["ByteByteGo videos", "https://www.youtube.com/@ByteByteGo"]]})
-    R.append({"title": "Googleyness & Leadership", "links": [
+    R.append({"cat": "Behavioural", "title": "Googleyness & Leadership", "links": [
         ["Tech Interview Handbook: Behavioral", "https://www.techinterviewhandbook.org/behavioral-interview/"],
         ["Google: How we hire", "https://www.google.com/about/careers/applications/how-we-hire/"],
         ["Videos", yt("google googleyness leadership interview")]]})
-    R.append({"title": "AI-era code comprehension drills", "links": [[nm, url] for _, (nm, url, g) in sorted(TRACKB.items())]})
-    R.append({"title": "Practice & channels", "links": [
+    R.append({"cat": "AI-era", "title": "AI-era code comprehension drills", "links": [[nm, url] for _, (nm, url, g) in sorted(TRACKB.items())]})
+    R.append({"cat": "Practice", "title": "Practice & channels", "links": [
         ["NeetCode roadmap", "https://neetcode.io/roadmap"], ["NeetCode (YouTube)", "https://www.youtube.com/@NeetCode"],
         ["take U forward (YouTube)", "https://www.youtube.com/@takeUforward"], ["interviewing.io mocks", "https://interviewing.io"]]})
     seen, R2 = set(), []
